@@ -1,1 +1,461 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+header {
+    background-color: #333;
+    z-index: 99;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    background-image: url('./assest/flower.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 40vh;
+    /* opacity: 0.5; */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    background-image: url('./assest/background1.avif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+}
+/* nav ul {
+    background-color: #125924 !important;
+
+    list-style: none;
+    padding: 0;
+
+}
+nav ul li {
+    margin-right: 20px;
+}
+nav ul li a:hover {
+    color: #ff9900;
+} */
+
+nav {
+    background-color: #f8f8f8;
+    /* padding: 10px 0; */
+    display: flex; /* Use flexbox for horizontal layout */
+    justify-content: flex-end; /* Align items to the right */
+    border-radius: 10px;
+    height: 10vh;
+    width: 90vw;
+    z-index: 99;
+    top: 10;
+    left: 10;
+    transition: 0.5s; 
+    display: flex;
+    overflow-x: hidden;
+    margin-top: 3vh;
+    margin-left: 3vw;
+    justify-content: space-between;
+    padding: 20px;
+ 
+}
+.banner {
+    color: #800000; /* Maroon color for text */
+    background-color: #ffffff; /* White background for banner */
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #800000; /* Maroon border */
+  }
+  .om-symbol {
+    font-size: 30px;
+    margin-right: 10px;
+  }
+  .astha-puja-text {
+    font-size: 25px;
+    font-weight: bold;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .ganesha-diya {
+    width: 100px; /* Adjust as needed */
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+  }
+nav .pujan{
+   font-family:serif, sans-serif;
+   padding: 3px;
+   align-items: center;
+   font-weight: bold;
+   display: flex;
+
+   color: #B0025F; /* Maroon color for text */
+   background-color: #ffffff; /* White background for banner */
+   text-align: center;
+
+}
+nav .pujan img{
+    height: 30px;
+    width: 30px;
+
+}
+nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    padding: 10px;
+}
+
+nav li {
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #04AA6D;
+}
+nav button {
+    font-family: "Averia Gruesa Libre", Sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #B0025F;
+    color: white;
+    border-radius:  6px;
+    width: 8vw;
+    height: 7vh;
+    border-width: 0; 
+    margin-right: 10px ;
+}
+
+h1 {
+    margin-top: 2vh;
+    font-size: 25px;
+}
+#ganpati {
+width: 100vw;
+height: 50vh;
+}
+/*  Swiper Styles */
+.swiper-container{
+    
+}
+.swiper-wrapper {
+    display: flex;
+    flex: wrap;
+    margin-top: 1vh;
+}
+
+.swiper-slide {
+    padding-right: 100px !important;
+}
+.swiper-slide img {
+   width: 29vw;
+   height: 40vh;
+
+}
+section {
+    padding: 20px;
+}
+
+.puja {
+    display: flex;
+    align-items: center;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 10px;
+    background-color: #c3142e;
+    background-size: 100% auto; /* Stretch background horizontally */
+    background-repeat: repeat-x; /* Repeat background pattern horizontally */
+    background-position: top; /* Position at the top */
+    
+    /* Animation properties for the wave effect */
+    color: white;
+}
+  
+  @keyframes wave {
+    0% {
+      background-position: 0 0;
+    }
+    50% {
+      background-position: 100px 50px;
+    }
+    100% {
+      background-position: 0 0;
+    }
+  }
+
+/* Style the image */
+.puja img {
+    width: 500px;
+    height: 500px;
+    margin-right: 20px;
+    border-radius: 4px;
+}
+
+/* Style the card content */
+.puja card-content {
+    flex: 1;
+}
+
+/* Add responsive styles */
+@media screen and (max-width: 768px) {
+    .puja {
+        flex-direction: column;
+    }
+
+    .puja img {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .swiper-slide img {
+        width: 30vw;
+        height: 24vh;
+     }
+}
+
+/*  services Card Container Styles */
+#services h2 {
+    text-align: center !important;
+}
+#services .card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Cards side by side */
+    padding: 16px;
+}
+/* Card Styles */
+#services .card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin: 8px;
+    width: calc(25% - 16px); /* Adjust card width */
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    object-fit: cover;
+    opacity: 100%;
+}
+#services .card img {
+    width: 100%;
+    height: 23vh;
+    border-radius: 4px;
+    transition: transform 0.2s ease-in-out; /* Smooth transition */
+}
+#services .card img:hover {
+    transform: scale(1.05);
+
+}
+#services .card-content {
+    padding: 16px;
+}
+#services .card-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+#services .card-description {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+#services .card-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+}
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    #services .card {
+        width: 100%; /* Cards stack vertically */
+    }
+}
+
+ /* Watsapp */
+
+.whatsapp-float {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+.my-whatsapp {
+    margin-top: 16px;
+}
+
+ /* Gallert */
+ .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    justify-content: center;
+  }
+  .gallery-item {
+    flex-basis: calc(25% - 10px);
+    cursor: pointer;
+  }
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #ddd;
+    transition: transform 0.2s;
+  }
+  .gallery-item:hover img {
+    transform: scale(1.05);
+  }
+  @media (max-width: 600px) {
+    .gallery-item {
+      flex-basis: calc(50% - 10px);
+    }
+  }
+  @media (max-width: 400px) {
+    .gallery-item {
+      flex-basis: 100%;
+    }
+  }
+  /* Modal Styles */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.9);
+  }
+  .modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+  }
+  .close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .close:hover,
+  .close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+
+/* The Modal (background) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4); /* Black with opacity */
+    z-index: 999;
+
+}
+
+/* Modal Content/Box */
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* Centered vertically */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    z-index: 999;
+    background-image:     url("https://asthapujahindipandit.com/wp-content/uploads/2023/11/Untitled-design.png")
+
+
+}
+
+/* The Close Button */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+#contact{
+    background-image: url('./assest/back1.jpeg');
+ 
+}
+
+/* satya */
+.satya{
+    /* background-image: url('./assest/kalash.jpeg'); */
+    width: 100%;
+
+}
+.satya .left{
+    width: 50%;
+    float: left;
+    display: flex;
+    flex: wrap;
+    overflow: hidden;
+}
+.satya .left img{
+    width: 50%;
+    display: flex;
+    gap: 10;
+
+}
+.satya .right{
+    float: right;
+}
+/* about */
+#about{
+    background-image: url('./assest/yellow.png');
+
+}

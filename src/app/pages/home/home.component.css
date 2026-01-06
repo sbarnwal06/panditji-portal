@@ -1,0 +1,182 @@
+/* ===========================
+   Swiper Banner
+=========================== */
+
+.swiper-container {
+    margin-top: 10px;
+    overflow: hidden;
+  }
+  
+  .swiper-wrapper {
+    display: flex;
+  }
+  
+  .swiper-slide {
+    padding-right: 20px;
+  }
+  
+  .swiper-slide img {
+    width: 100%;
+    height: 40vh;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  /* ===========================
+     WhatsApp Floating Button
+  =========================== */
+  
+  .whatsapp-float {
+    position: fixed;
+    width: 55px;
+    height: 55px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #ffffff;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 32px;
+    line-height: 55px;
+    box-shadow: 2px 2px 5px #999;
+    z-index: 999;
+  }
+  
+  .whatsapp-float i {
+    margin-top: 12px;
+  }
+  
+  /* ===========================
+     Puja Section
+  =========================== */
+  
+  .puja {
+    display: flex;
+    align-items: center;
+    background-color: #c3142e;
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 30px;
+    margin: 30px 10px;
+    gap: 20px;
+  }
+  
+  .puja img {
+    width: 450px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  
+  .puja .card-content h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+  
+  .puja .card-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  
+  /* ===========================
+     Services Section
+  =========================== */
+  
+  #services {
+    padding: 40px 10px;
+  }
+  
+  #services h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+  }
+  
+  .card {
+    width: calc(25% - 20px);
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+  }
+  
+  .card-content {
+    padding: 16px;
+  }
+  
+  .card-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  
+  .card-description {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+  
+  .card-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: #ffffff;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  /* ===========================
+     Responsive Design
+  =========================== */
+  
+  @media (max-width: 1024px) {
+    .card {
+      width: calc(50% - 20px);
+    }
+  
+    .puja img {
+      width: 350px;
+      height: 350px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .puja {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .puja img {
+      width: 100%;
+      height: auto;
+    }
+  
+    .card {
+      width: 100%;
+    }
+  
+    .swiper-slide img {
+      height: 30vh;
+    }
+  }
+  
